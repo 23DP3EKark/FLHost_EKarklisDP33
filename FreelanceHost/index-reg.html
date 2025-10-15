@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="navdiv">
+                    <div class="logo"><a href="index.html">FL Host</a></div>
+                    <ul>
+                        <li><a href="index.html">Sākums</a></li>
+                        <li><a href="index-au.html">Par mums</a></li>
+                        <li><a href="index-cu.html">Kontakti</a></li>
+                        <button class="signin"><a href="#">Pierakstīties</a></button>
+                        <button class="signup"><a href="index-reg.html">Piereģistrēties</a></button>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="registration">
+                <h1>Reģistrācija</h1>
+                <form action="registration">
+                    <div class="user-inputs">
+                        <label for="username">
+                            <input type="text" id="username" name="username" placeholder="Lietotājvārds" required>
+                        </label>
+    
+                        <label for="name">
+                            <input type="text" id="name" name="name" placeholder="Vārds" required>
+                        </label>
+
+                        <label for="surname">
+                            <input type="text" id="surname" name="surname" placeholder="Uzvārds" required>
+                        </label>
+                        
+                        <label for="email">
+                            <input type="email" id="email" name="email" placeholder="E-pasts" required>
+                        </label>
+    
+                        <label for="password">
+                            <input type="password" id="password" name="password" placeholder="Parole" required>
+                        </label>
+    
+                        <label for="password-confirm">
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="Apstiprināt paroli" required>
+                        </label>
+                    </div>
+
+                    <div class="terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">Esmu iepazinies un piekrītu <span><a href="">noteikumiem</a></span>.</label>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="register-button">Reģistrēties</button>
+                        <button type="reset" class="cancel-button"><a href="index.html">Atcelt</a></button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="rules">
+                <h2>Noteikumi</h2>
+                <p>
+                    Lietojot mūsu pakalpojumus, jūs piekrītat ievērot šos noteikumus un nosacījumus. 
+                    Jūsu konta drošība ir jūsu atbildība, un jūs esat atbildīgs par visu darbību, kas notiek jūsu kontā. 
+                    Mēs paturam tiesības jebkurā laikā mainīt šos noteikumus, un izmaiņas stāsies spēkā brīdī, kad tās tiks publicētas mūsu vietnē.
+                </p>
+                <p>
+                    Jūs apstiprināt, ka sniegtā informācija ir patiesa un precīza. 
+                    Nepareizas vai maldinošas informācijas sniegšana var novest pie jūsu konta dzēšanas.
+                </p>
+                <p>
+                    Mēs neesam atbildīgi par jebkādiem zaudējumiem vai bojājumiem, kas radušies jūsu portfeļa izmantošanas rezultātā. 
+                    Jūs izmantojat mūsu pakalpojumus uz savu risku.
+                </p>
+                <p>
+                    Ja jums ir kādi jautājumi par šiem noteikumiem, lūdzu, <span class="contact-us"><a href="#">sazinieties ar mums</a></span>.
+                </p>
+            </section>
+        </main>
+
+        <script src="" async defer></script>
+    </body>
+</html>
